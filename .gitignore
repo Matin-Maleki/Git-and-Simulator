@@ -1,1 +1,15 @@
+# Compiled object files
+*.o
+*.obj
 
+# Executable files
+*.exe
+*.out
+
+# Libraries
+*.dll
+*.a
+
+# Build directories
+build/
+cmake-build-*/
